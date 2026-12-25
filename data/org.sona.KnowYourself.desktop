@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Know Yourself With Sona
+Comment=Personality tests and an honest IQ estimate, made for blind and sighted people.
+Exec=know-yourself-with-sona
+Icon=org.sona.KnowYourself
+Terminal=false
+Categories=Education;
+Keywords=personality;test;IQ;big five;self-esteem;career;accessible;
