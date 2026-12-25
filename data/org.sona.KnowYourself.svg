@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Know Yourself With Sona. Copyright (C) 2026 Carol and Josh (jhdrummer3). AGPL-3.0-or-later. -->
+  <rect width="256" height="256" rx="48" fill="#1f6f63"/>
+  <circle cx="128" cy="104" r="62" fill="#eef6f4"/>
+  <path d="M60 220c8-44 36-66 68-66s60 22 68 66z" fill="#eef6f4"/>
+  <path d="M104 86c4-14 14-20 26-20 15 0 26 10 26 23 0 11-6 17-15 22-7 4-10 8-10 16v6" fill="none" stroke="#1f6f63" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="131" cy="150" r="7" fill="#1f6f63"/>
+  <path d="M188 40l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2z" fill="#ffd54a"/>
+</svg>
